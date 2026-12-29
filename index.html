@@ -4,492 +4,257 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PlayCash – Play Games. Earn Rewards.</title>
-<meta name="description" content="Discover mobile games and apps, complete activities, and earn rewards with PlayCash.">
+<title>PlayCash – Get Paid to Play</title>
 
 <style>
-:root {
-  --purple: #6738dc;
-  --dark: #211344;
-  --light: #f7f5ff;
-  --green: #21b779;
-  --muted: #77738a;
-}
-
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--dark);
-  background: #fff;
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #202438;
   line-height: 1.6;
 }
 
-a {
-  text-decoration: none;
-}
-
-.container {
-  width: 90%;
-  max-width: 1120px;
-  margin: auto;
-}
-
 header {
-  padding: 20px 0;
-  border-bottom: 1px solid #eeeaf8;
-}
-
-.nav {
+  background: white;
+  padding: 18px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,.05);
 }
 
 .logo {
-  font-size: 27px;
-  font-weight: 900;
-  color: var(--purple);
-  letter-spacing: -1px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #6546e8;
 }
 
 .logo span {
-  color: var(--dark);
+  color: #25283b;
 }
 
-.nav-btn {
-  background: var(--purple);
+.header-btn, .cta {
+  background: #6546e8;
   color: white;
-  padding: 11px 23px;
-  border-radius: 30px;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 9px;
   font-weight: bold;
-  font-size: 14px;
+  display: inline-block;
 }
 
 .hero {
-  background: linear-gradient(135deg, #f7f2ff, #eee7ff);
-  padding: 75px 0 85px;
-  overflow: hidden;
+  padding: 75px 7%;
+  text-align: center;
+  background: linear-gradient(135deg,#f0edff,#ffffff);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 45px;
-  align-items: center;
-}
-
-.announcement {
+.tag {
   display: inline-block;
-  background: #e4d9ff;
-  color: #6034c7;
-  padding: 8px 15px;
+  background: #e5dfff;
+  color: #6546e8;
+  padding: 7px 15px;
   border-radius: 30px;
   font-size: 13px;
   font-weight: bold;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 h1 {
-  font-size: clamp(42px, 5vw, 62px);
-  line-height: 1.08;
-  letter-spacing: -2.5px;
-  margin-bottom: 22px;
+  font-size: clamp(34px,5vw,54px);
+  line-height: 1.15;
+  max-width: 780px;
+  margin: 0 auto 20px;
 }
 
 h1 span {
-  color: var(--purple);
+  color: #6546e8;
 }
 
-.hero-text {
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  color: #606477;
   font-size: 18px;
-  color: #666078;
-  max-width: 510px;
-  margin-bottom: 28px;
 }
 
-.primary-btn {
-  display: inline-block;
-  background: var(--purple);
-  color: white;
-  padding: 17px 32px;
-  border-radius: 12px;
-  font-size: 17px;
-  font-weight: 800;
-  box-shadow: 0 8px 20px rgba(103,56,220,.22);
-  transition: .2s;
-}
-
-.primary-btn:hover {
-  background: #5128bd;
-  transform: translateY(-2px);
-}
-
-.trust-note {
-  margin-top: 16px;
-  color: #77738a;
-  font-size: 13px;
-}
-
-.phone-area {
-  display: flex;
-  justify-content: center;
-  position: relative;
-}
-
-.phone {
-  width: 275px;
-  min-height: 440px;
-  background: #211344;
-  border: 9px solid #211344;
-  border-radius: 36px;
-  padding: 20px 15px;
-  box-shadow: 0 25px 55px rgba(45,24,91,.25);
-  transform: rotate(3deg);
-}
-
-.phone-screen {
-  background: white;
-  height: 100%;
-  min-height: 400px;
-  border-radius: 23px;
-  padding: 22px 15px;
-  text-align: center;
-}
-
-.phone-top {
-  font-size: 12px;
-  color: #888;
-  margin-bottom: 24px;
-}
-
-.app-icon {
-  width: 85px;
-  height: 85px;
-  background: linear-gradient(135deg,#8355f5,#5127c2);
-  border-radius: 24px;
-  margin: auto auto 15px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 38px;
-  font-weight: 900;
-  box-shadow: 0 10px 20px #d9cdfb;
-}
-
-.phone-screen h3 {
-  font-size: 23px;
-}
-
-.phone-screen p {
-  font-size: 12px;
-  color: #888;
-  margin: 5px 0 20px;
-}
-
-.reward-card {
-  background: #f3efff;
-  padding: 15px;
-  border-radius: 13px;
-  margin-bottom: 12px;
-  text-align: left;
-}
-
-.reward-card strong {
-  color: var(--purple);
-  font-size: 16px;
-}
-
-.reward-card small {
+.hero small {
   display: block;
-  color: #777;
-}
-
-.phone-bottom {
-  background: var(--purple);
-  padding: 12px;
-  color: white;
-  border-radius: 10px;
-  font-weight: bold;
-  margin-top: 15px;
-  font-size: 13px;
+  margin-top: 14px;
+  color: #777b8d;
 }
 
 .section {
-  padding: 75px 0;
-}
-
-.section-heading {
+  padding: 65px 7%;
   text-align: center;
-  max-width: 650px;
-  margin: 0 auto 45px;
 }
 
-.section-heading h2 {
-  font-size: 35px;
-  line-height: 1.2;
-  margin-bottom: 13px;
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
 }
 
-.section-heading p {
-  color: var(--muted);
+.section-intro {
+  color: #6b7082;
+  max-width: 620px;
+  margin: 0 auto 35px;
 }
 
-.activity-section {
-  background: white;
-  padding: 35px 0;
-  border-bottom: 1px solid #eee;
-}
-
-.activity-title {
-  text-align: center;
-  font-size: 13px;
-  color: #999;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  font-weight: bold;
-  margin-bottom: 15px;
-}
-
-.activity-list {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-.activity-item {
-  background: #f7f5fc;
-  padding: 11px 18px;
-  border-radius: 10px;
-  font-size: 13px;
-  color: #625b76;
-}
-
-.activity-item b {
-  color: var(--purple);
-}
-
-.steps {
+.cards {
   display: grid;
   grid-template-columns: repeat(3,1fr);
-  gap: 22px;
-}
-
-.step-card {
-  padding: 30px 25px;
-  background: #faf9ff;
-  border: 1px solid #eee9ff;
-  border-radius: 18px;
-  text-align: center;
-}
-
-.step-number {
-  background: #e9e0ff;
-  color: var(--purple);
-  height: 58px;
-  width: 58px;
-  border-radius: 18px;
-  margin: 0 auto 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  font-weight: 900;
-}
-
-.step-card h3 {
-  margin-bottom: 10px;
-}
-
-.step-card p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.benefits-section {
-  background: var(--light);
-}
-
-.benefits-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
   gap: 20px;
-}
-
-.benefit {
-  background: white;
-  padding: 27px;
-  border-radius: 15px;
-  display: flex;
-  gap: 17px;
-}
-
-.benefit-icon {
-  background: #eee7ff;
-  min-width: 48px;
-  height: 48px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 13px;
-  font-size: 23px;
-}
-
-.benefit h3 {
-  font-size: 17px;
-  margin-bottom: 5px;
-}
-
-.benefit p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.cta-section {
-  background: linear-gradient(130deg,#6433d4,#41208e);
-  color: white;
-  text-align: center;
-  padding: 75px 20px;
-}
-
-.cta-section h2 {
-  font-size: 37px;
-  margin-bottom: 15px;
-}
-
-.cta-section p {
-  max-width: 570px;
-  margin: 0 auto 25px;
-  color: #e5dcff;
-}
-
-.cta-section .primary-btn {
-  background: white;
-  color: var(--purple);
-  box-shadow: none;
-}
-
-.faq-list {
-  max-width: 760px;
+  max-width: 1000px;
   margin: auto;
 }
 
-details {
-  padding: 20px;
-  border-bottom: 1px solid #eee;
+.card {
+  background: white;
+  padding: 27px 20px;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(0,0,0,.05);
 }
 
-summary {
-  cursor: pointer;
+.card .emoji {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #737789;
+  font-size: 14px;
+}
+
+.cash-section {
+  background: #24203e;
+  color: white;
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.cash-section h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.cash-section p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #dedaf0;
+}
+
+.steps {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.step {
+  background: white;
+  padding: 25px 18px;
+  border-radius: 13px;
+}
+
+.number {
+  background: #6546e8;
+  color: white;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  margin: 0 auto 13px;
   font-weight: bold;
+}
+
+.step h3 {
+  margin-bottom: 8px;
+}
+
+.step p {
+  color: #737789;
+  font-size: 14px;
+}
+
+.faq {
+  max-width: 750px;
+  margin: auto;
+  text-align: left;
+}
+
+.faq-item {
+  background: white;
+  padding: 19px 22px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.faq-item h3 {
   font-size: 16px;
+  margin-bottom: 5px;
 }
 
-details p {
-  margin-top: 12px;
-  color: var(--muted);
+.faq-item p {
+  color: #737789;
   font-size: 14px;
 }
 
-.eligibility {
-  background: #faf9ff;
-  padding: 30px;
-  border-radius: 15px;
-  max-width: 760px;
-  margin: 35px auto 0;
+.final {
+  background: #eeeaff;
+  padding: 60px 7%;
+  text-align: center;
 }
 
-.eligibility h3 {
-  margin-bottom: 10px;
+.final h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
 }
 
-.eligibility p {
-  font-size: 14px;
-  color: var(--muted);
+.final p {
+  color: #656a7c;
+  margin-bottom: 25px;
 }
 
 footer {
-  background: #211344;
-  color: #d5cde7;
-  padding: 35px 0;
   text-align: center;
+  padding: 25px;
+  color: #85899a;
   font-size: 12px;
+  background: white;
 }
 
-footer .logo {
-  margin-bottom: 10px;
-  color: white;
-}
-
-footer p {
-  margin: 8px auto;
-  max-width: 750px;
-}
-
-footer a {
-  color: white;
-  text-decoration: underline;
-}
-
-@media(max-width:800px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
+@media(max-width:700px) {
+  header {
+    padding: 15px 5%;
   }
 
-  .hero-text {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .phone-area {
-    margin-top: 30px;
-  }
-
-  .steps {
-    grid-template-columns: 1fr;
-  }
-
-  .benefits-grid {
-    grid-template-columns: 1fr;
-  }
-
-  h1 {
-    font-size: 43px;
-  }
-
-  .section-heading h2,
-  .cta-section h2 {
-    font-size: 30px;
-  }
-}
-
-@media(max-width:450px) {
-  .nav-btn {
+  .header-btn {
     padding: 10px 14px;
-    font-size: 12px;
-  }
-
-  .logo {
-    font-size: 23px;
+    font-size: 13px;
   }
 
   .hero {
-    padding: 55px 0;
+    padding: 55px 6%;
   }
 
-  .activity-list {
-    gap: 8px;
+  .cards, .steps {
+    grid-template-columns: 1fr;
   }
 
-  .activity-item {
-    font-size: 11px;
+  .section {
+    padding: 48px 6%;
   }
 }
 </style>
@@ -497,352 +262,134 @@ footer a {
 
 <body>
 
-<!-- AFFILIATE DESTINATION -->
-<script>
-const OFFER_LINK =
-"https://linkthem.net/?offer_id=4903&aff_id=206746";
-</script>
-
 <header>
-  <div class="container nav">
-    <div class="logo">Play<span>Cash</span> 💜</div>
-    <a href="https://linkthem.net/?offer_id=4903&aff_id=206746"
-       class="nav-btn">Get Started →</a>
-  </div>
+  <div class="logo">Play<span>Cash</span></div>
+  <a class="header-btn" href="https://linkthem.net/?offer_id=4903&aff_id=206746">Get Started</a>
 </header>
 
-<!-- HERO -->
 <section class="hero">
-  <div class="container hero-grid">
+  <div class="tag">PLAY • INSTALL • EARN</div>
 
-    <div>
-      <div class="announcement">
-        🎮 DISCOVER THE PLAYCASH REWARDS EXPERIENCE
-      </div>
+  <h1>Get Paid <span>Real Cash</span> to Install Apps and Play Games</h1>
 
-      <h1>
-        Play Games.<br>
-        Install Apps.<br>
-        <span>Earn Rewards.</span>
-      </h1>
+  <p>
+    Discover fun mobile games and apps, complete eligible activities,
+    and earn cash rewards for your participation with PlayCash.
+  </p>
 
-      <p class="hero-text">
-        Turn your mobile gaming time into an opportunity
-        to earn rewards. Discover new apps, explore exciting
-        games and complete activities through PlayCash.
-      </p>
+  <a class="cta" href="https://linkthem.net/?offer_id=4903&aff_id=206746">
+    Start Earning Today →
+  </a>
 
-      <a href="https://linkthem.net/?offer_id=4903&aff_id=206746"
-         class="primary-btn">GET STARTED NOW →</a>
-
-      <p class="trust-note">
-        ✓ Explore available offers &nbsp; ✓ Mobile-friendly experience
-      </p>
-    </div>
-
-    <div class="phone-area">
-      <div class="phone">
-        <div class="phone-screen">
-
-          <div class="phone-top">9:41 &nbsp; ● ● ●</div>
-
-          <div class="app-icon">P</div>
-
-          <h3>PlayCash</h3>
-          <p>Play. Discover. Get rewarded.</p>
-
-          <div class="reward-card">
-            <strong>🎮 Discover Games</strong>
-            <small>Explore available gaming offers</small>
-          </div>
-
-          <div class="reward-card">
-            <strong>📲 Try New Apps</strong>
-            <small>Find apps and complete activities</small>
-          </div>
-
-          <div class="reward-card">
-            <strong>🏆 Earn Rewards</strong>
-            <small>Complete qualifying tasks</small>
-          </div>
-
-          <div class="phone-bottom">
-            START EXPLORING →
-          </div>
-
-        </div>
-      </div>
-    </div>
-
-  </div>
+  <small>Explore available offers and see how you can earn.</small>
 </section>
 
-<!-- ACTIVITY STRIP -->
-<section class="activity-section">
-  <div class="container">
-    <div class="activity-title">
-      WHAT YOU CAN EXPLORE
-    </div>
-
-    <div class="activity-list">
-      <div class="activity-item">🎮 <b>Mobile Games</b></div>
-      <div class="activity-item">📱 <b>New Apps</b></div>
-      <div class="activity-item">🏆 <b>Reward Activities</b></div>
-      <div class="activity-item">⭐ <b>Special Offers</b></div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
 <section class="section">
-  <div class="container">
+  <h2>Earn While Doing What You Enjoy</h2>
+  <p class="section-intro">
+    Turn everyday mobile activities into opportunities to earn real cash.
+  </p>
 
-    <div class="section-heading">
-      <h2>How Does PlayCash Work?</h2>
-      <p>
-        Getting started is simple. Follow these steps
-        to discover available rewards and activities.
-      </p>
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">📲</div>
+      <h3>Install Apps</h3>
+      <p>Discover and install participating mobile apps to qualify for available rewards.</p>
     </div>
 
-    <div class="steps">
-
-      <div class="step-card">
-        <div class="step-number">1</div>
-        <h3>Get Started</h3>
-        <p>
-          Click the button to access the available
-          PlayCash offer and follow the instructions.
-        </p>
-      </div>
-
-      <div class="step-card">
-        <div class="step-number">2</div>
-        <h3>Install & Play</h3>
-        <p>
-          Explore participating mobile apps and games.
-          Install them and complete the activities
-          specified in each offer.
-        </p>
-      </div>
-
-      <div class="step-card">
-        <div class="step-number">3</div>
-        <h3>Earn Rewards</h3>
-        <p>
-          Complete qualifying activities and receive
-          rewards according to the individual offer's
-          terms and conditions.
-        </p>
-      </div>
-
+    <div class="card">
+      <div class="emoji">🎮</div>
+      <h3>Play Games</h3>
+      <p>Try mobile games and complete the activities required by eligible offers.</p>
     </div>
 
-    <div style="text-align:center;margin-top:35px;">
-      <a href="https://linkthem.net/?offer_id=4903&aff_id=206746"
-         class="primary-btn">EXPLORE PLAYCASH →</a>
-    </div>
-
-  </div>
-</section>
-
-<!-- BENEFITS -->
-<section class="section benefits-section">
-  <div class="container">
-
-    <div class="section-heading">
-      <h2>Why Explore PlayCash?</h2>
-      <p>
-        Discover a different way to experience mobile apps
-        and gaming while working toward rewards.
-      </p>
-    </div>
-
-    <div class="benefits-grid">
-
-      <div class="benefit">
-        <div class="benefit-icon">🎮</div>
-        <div>
-          <h3>Get Rewarded for Gaming</h3>
-          <p>
-            Explore participating games and earn rewards
-            by completing eligible gaming milestones.
-          </p>
-        </div>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">📲</div>
-        <div>
-          <h3>Discover New Apps</h3>
-          <p>
-            Find interesting mobile applications
-            and explore available installation offers.
-          </p>
-        </div>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">⏱️</div>
-        <div>
-          <h3>Choose Your Activities</h3>
-          <p>
-            Browse the available opportunities and
-            choose activities that interest you.
-          </p>
-        </div>
-      </div>
-
-      <div class="benefit">
-        <div class="benefit-icon">🏆</div>
-        <div>
-          <h3>Work Toward Rewards</h3>
-          <p>
-            Track the requirements of participating
-            offers and complete their qualifying tasks.
-          </p>
-        </div>
-      </div>
-
+    <div class="card">
+      <div class="emoji">💵</div>
+      <h3>Earn Cash</h3>
+      <p>Receive cash rewards when you successfully complete qualifying activities.</p>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta-section">
-  <div class="container">
-    <h2>Your Next Game Could Be Rewarding!</h2>
+<section class="cash-section">
+  <h2>Yes, You Can Earn Actual Cash!</h2>
+  <p>
+    PlayCash connects you with reward opportunities that pay for
+    qualifying app installations and gaming activities. Choose an offer,
+    follow its instructions, and complete the required tasks to qualify.
+  </p>
 
-    <p>
-      Ready to discover mobile games and apps that offer
-      rewards for completing activities? Get started
-      and explore what's available.
-    </p>
-
-    <a href="https://linkthem.net/?offer_id=4903&aff_id=206746"
-       class="primary-btn">START EARNING REWARDS →</a>
-  </div>
+  <a class="cta" href="https://linkthem.net/?offer_id=4903&aff_id=206746">
+    Explore Cash Rewards →
+  </a>
 </section>
 
-<!-- FAQ -->
 <section class="section">
-  <div class="container">
+  <h2>How It Works</h2>
+  <p class="section-intro">Getting started takes just three simple steps.</p>
 
-    <div class="section-heading">
-      <h2>Frequently Asked Questions</h2>
-      <p>Everything you need to know before getting started.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="number">1</div>
+      <h3>Choose an Offer</h3>
+      <p>Browse the available apps and games.</p>
     </div>
 
-    <div class="faq-list">
-
-      <details>
-        <summary>What is PlayCash?</summary>
-        <p>
-          PlayCash introduces users to participating
-          mobile applications and games where eligible
-          activities may earn rewards.
-        </p>
-      </details>
-
-      <details>
-        <summary>Can I really earn by playing games?</summary>
-        <p>
-          Participating gaming offers may provide rewards
-          for completing specified milestones, such as
-          reaching certain levels or completing tasks.
-          Requirements vary by offer.
-        </p>
-      </details>
-
-      <details>
-        <summary>Do I get rewarded for installing apps?</summary>
-        <p>
-          Some participating offers provide rewards for
-          installing and using eligible applications.
-          Always check the individual offer requirements.
-        </p>
-      </details>
-
-      <details>
-        <summary>How do I get started?</summary>
-        <p>
-          Click any Get Started button on this page.
-          You will be redirected to the available offer
-          where you can review the instructions.
-        </p>
-      </details>
-
-      <details>
-        <summary>When will I receive my rewards?</summary>
-        <p>
-          Reward approval and payment timelines depend
-          on the specific offer, successful tracking,
-          eligibility and completion requirements.
-        </p>
-      </details>
-
-      <details>
-        <summary>Is every activity guaranteed to pay?</summary>
-        <p>
-          No. Only qualifying activities that meet the
-          applicable offer requirements are eligible
-          for rewards. Review all terms before participating.
-        </p>
-      </details>
-
+    <div class="step">
+      <div class="number">2</div>
+      <h3>Complete Activities</h3>
+      <p>Install apps or play games according to the offer instructions.</p>
     </div>
 
-    <div class="eligibility">
-      <h3>Important Information</h3>
-      <p>
-        Participation is subject to offer availability,
-        eligibility, geographic restrictions and individual
-        advertiser requirements. Installing an application
-        alone does not necessarily qualify for a reward.
-        Some activities require additional steps or milestones.
-        Rewards are not guaranteed and are subject to verification.
-      </p>
+    <div class="step">
+      <div class="number">3</div>
+      <h3>Qualify for Rewards</h3>
+      <p>Complete the requirements to qualify for the advertised cash reward.</p>
     </div>
-
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="cta-section">
-  <div class="container">
-    <h2>Ready to Explore PlayCash?</h2>
-    <p>
-      Discover available apps, try participating games
-      and find out which activities offer rewards.
-    </p>
+<section class="section" style="background:#f0eff8;">
+  <h2>Frequently Asked Questions</h2>
 
-    <a href="https://linkthem.net/?offer_id=4903&aff_id=206746"
-       class="primary-btn">GET STARTED TODAY →</a>
+  <div class="faq">
+    <div class="faq-item">
+      <h3>Can I really earn cash?</h3>
+      <p>Yes. Participating offers provide cash rewards when their qualifying requirements are successfully completed.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How do I earn?</h3>
+      <p>Choose an offer, install the required app or play a participating game, and complete the stated tasks.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Do all activities pay the same?</h3>
+      <p>No. Rewards and requirements vary depending on the individual offer.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>When do I receive my reward?</h3>
+      <p>Reward approval and payment depend on successful tracking, verification, eligibility, and the terms of the offer.</p>
+    </div>
   </div>
+</section>
+
+<section class="final">
+  <h2>Ready to Play and Earn?</h2>
+  <p>Explore available offers and start turning app activities into cash rewards.</p>
+
+  <a class="cta" href="https://linkthem.net/?offer_id=4903&aff_id=206746">
+    Get Started with PlayCash →
+  </a>
 </section>
 
 <footer>
-  <div class="container">
-
-    <div class="logo">PlayCash 💜</div>
-
-    <p>
-      PlayCash is presented as a promotional rewards
-      opportunity. Actual participation, reward eligibility
-      and payments depend on the terms of individual offers.
-    </p>
-
-    <p>
-      This website is an independent promotional page
-      and is not affiliated with or endorsed by any
-      particular app developer unless expressly stated.
-    </p>
-
-    <p>
-      © 2026 PlayCash. All rights reserved.
-    </p>
-
-  </div>
+  <p>© 2026 PlayCash. All rights reserved.</p>
+  <p style="margin-top:8px;">
+    Rewards are subject to offer availability, eligibility, successful tracking,
+    verification, and individual offer terms. Earnings are not guaranteed.
+  </p>
 </footer>
 
 </body>
